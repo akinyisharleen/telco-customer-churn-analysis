@@ -111,4 +111,4 @@ By combining spreadsheet analysis, SQL-based investigation, and interactive busi
 
 The findings highlight the importance of understanding customer behaviour, monitoring early-tenure attrition, and developing targeted retention strategies to support recurring revenue and long-term business performance.
 
-**One thing:** Before committing, make sure your Power BI dashboard is actually completed. We can update the README as the project progresses.
+
